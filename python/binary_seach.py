@@ -2,7 +2,7 @@ def search(lista, item):
     tamanho = len(lista) # Obtém o tamanho da lista
     alto = tamanho - 1 # Índice do último elemento
     baixo = 0 # Índice do primeiro elemento
-    while(baixo <= alto): 
+    while(baixo <= alto): # baixo <= alto para garantir que ainda há elementos para verificar
         meio = (alto + baixo) // 2 
         chute = lista[meio] # Chute é o elemento do meio
         if chute == item:
